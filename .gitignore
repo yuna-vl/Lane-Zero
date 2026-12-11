@@ -1,0 +1,31 @@
+# Compiled Java & Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# SQLite database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
