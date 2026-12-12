@@ -5,12 +5,15 @@ import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 
 /**
- * Controller for the player dashboard showing profile info and menu actions.
+ * Controller for the desktop racing main menu dashboard.
  */
 public class DashboardController {
 
     @FXML
-    private Label playerNameLabel;
+    private Label topPlayerLabel;
+
+    @FXML
+    private Label welcomeLabel;
 
     @FXML
     private Label creditsLabel;
@@ -23,9 +26,10 @@ public class DashboardController {
         String name = CurrentPlayer.isLoggedIn() ? CurrentPlayer.getName() : "Driver";
         int credits = CurrentPlayer.isLoggedIn() ? CurrentPlayer.getCredits() : 0;
 
-        playerNameLabel.setText("Welcome, " + name);
-        creditsLabel.setText("Credits: " + credits + " CR");
-        statusLabel.setText("Use Tab to navigate, Enter to select, Escape to log out.");
+        topPlayerLabel.setText(name);
+        welcomeLabel.setText("Welcome back, " + name);
+        creditsLabel.setText(String.format("%,d CR", credits));
+        statusLabel.setText("Select a mode below. Use Tab, Enter, or Escape to navigate.");
     }
 
     @FXML
@@ -41,6 +45,11 @@ public class DashboardController {
     @FXML
     private void handleLeaderboard() {
         statusLabel.setText("Leaderboard: Coming soon");
+    }
+
+    @FXML
+    private void handleSettings() {
+        statusLabel.setText("Settings: Coming soon");
     }
 
     @FXML
