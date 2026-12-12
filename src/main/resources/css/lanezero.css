@@ -1,0 +1,486 @@
+/* Lane Zero stylesheet: all colours defined once in .root */
+.root {
+    -bg: #0E0F12;
+    -panel: #1A1C21;
+    -text: #F2F2F2;
+    -text-dim: #9AA0A6;
+    -accent: #FFC400;
+    -danger: #E5484D;
+    -success: #3DD68C;
+
+    -glass-bg: rgba(20, 23, 30, 0.84);
+    -glass-edge: rgba(255, 196, 0, 0.36);
+    -input-bg: rgba(14, 15, 18, 0.88);
+    -card-bg: rgba(24, 27, 34, 0.86);
+    -card-border: rgba(154, 160, 166, 0.24);
+    -accent-soft: rgba(255, 196, 0, 0.14);
+    -danger-soft: rgba(229, 72, 77, 0.14);
+
+    -fx-background-color: -bg;
+    -fx-text-fill: -text;
+    -fx-font-family: "Barlow";
+    -fx-font-size: 14px;
+}
+
+/* Transparent root inside FXML screens so shared RacingBackground shows through */
+.screen-root {
+    -fx-background-color: transparent;
+}
+
+/* Hero branding on left of split Login / Register */
+.hero-kicker {
+    -fx-text-fill: -accent;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.hero-title {
+    -fx-text-fill: -text;
+    -fx-font-size: 54px;
+    -fx-font-weight: bold;
+}
+
+.hero-tagline {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 17px;
+}
+
+.hero-accent-bar {
+    -fx-fill: -accent;
+}
+
+.car-body {
+    -fx-fill: -panel;
+    -fx-stroke: -text-dim;
+    -fx-stroke-width: 1.8;
+}
+
+.car-glass {
+    -fx-fill: -bg;
+    -fx-stroke: -text-dim;
+    -fx-stroke-width: 1.0;
+}
+
+.car-trim {
+    -fx-fill: -accent;
+}
+
+.car-wheel {
+    -fx-fill: -bg;
+    -fx-stroke: -accent;
+    -fx-stroke-width: 2.5;
+}
+
+/* Rounded glass card for Login / Register form */
+.glass-card {
+    -fx-background-color: -glass-bg;
+    -fx-background-radius: 14;
+    -fx-border-color: -glass-edge;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 14;
+    -fx-padding: 30 34 28 34;
+    -fx-effect: dropshadow(gaussian, -bg, 28, 0.55, 0, 10);
+}
+
+.panel {
+    -fx-background-color: -panel;
+    -fx-background-radius: 10;
+    -fx-border-color: -card-border;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-padding: 28;
+}
+
+.title-label {
+    -fx-text-fill: -text;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.subtitle-label {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 14px;
+}
+
+.field-label {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.dim-label {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 13px;
+}
+
+.accent-label {
+    -fx-text-fill: -accent;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.error-label {
+    -fx-text-fill: -danger;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.success-label {
+    -fx-text-fill: -success;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Form inputs */
+.text-field, .password-field {
+    -fx-background-color: -input-bg;
+    -fx-text-fill: -text;
+    -fx-prompt-text-fill: -text-dim;
+    -fx-border-color: -card-border;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-padding: 10 14 10 14;
+    -fx-pref-height: 42;
+    -fx-font-size: 14px;
+}
+
+/* Fix oversized bullet dots in JavaFX PasswordField by using Segoe UI / System metrics */
+.password-field {
+    -fx-font-family: "Segoe UI", "System";
+    -fx-font-size: 13px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: -accent;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, -accent, 10, 0.35, 0, 0);
+}
+
+/* Eye toggle button beside password fields */
+.eye-button {
+    -fx-background-color: -input-bg;
+    -fx-border-color: -card-border;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-pref-width: 42;
+    -fx-pref-height: 42;
+    -fx-min-width: 42;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+.eye-button:hover {
+    -fx-border-color: -accent;
+    -fx-background-color: -panel;
+}
+
+.eye-button:focused {
+    -fx-border-color: -accent;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, -accent, 10, 0.45, 0, 0);
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: -card-bg;
+    -fx-text-fill: -text;
+    -fx-border-color: -card-border;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-padding: 10 18 10 18;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: derive(-panel, 16%);
+    -fx-border-color: -text-dim;
+}
+
+.button:focused {
+    -fx-border-color: -accent;
+    -fx-border-width: 2.5;
+    -fx-effect: dropshadow(three-pass-box, -accent, 10, 0.65, 0, 0);
+}
+
+.primary-button {
+    -fx-background-color: -accent;
+    -fx-text-fill: -bg;
+    -fx-border-color: -accent;
+    -fx-pref-height: 46;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.primary-button:hover {
+    -fx-background-color: derive(-accent, 16%);
+    -fx-border-color: derive(-accent, 16%);
+    -fx-effect: dropshadow(gaussian, -accent, 14, 0.45, 0, 2);
+}
+
+.primary-button:pressed {
+    -fx-background-color: derive(-accent, -14%);
+    -fx-translate-y: 1.5;
+}
+
+.primary-button:focused {
+    -fx-border-color: -text;
+    -fx-border-width: 2.5;
+    -fx-effect: dropshadow(three-pass-box, -accent, 12, 0.85, 0, 0);
+}
+
+.link-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: -text-dim;
+    -fx-border-color: transparent;
+    -fx-border-width: 1.5;
+    -fx-padding: 6 12 6 12;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.link-button:hover {
+    -fx-background-color: transparent;
+    -fx-text-fill: -accent;
+    -fx-border-color: transparent;
+}
+
+.link-button:focused {
+    -fx-background-color: -accent-soft;
+    -fx-text-fill: -accent;
+    -fx-border-color: -accent;
+    -fx-border-width: 2;
+}
+
+.danger-button {
+    -fx-background-color: -danger-soft;
+    -fx-text-fill: -danger;
+    -fx-border-color: -danger;
+    -fx-padding: 8 16 8 16;
+}
+
+.danger-button:hover {
+    -fx-background-color: -danger;
+    -fx-text-fill: -text;
+}
+
+.danger-button:focused {
+    -fx-border-color: -accent;
+    -fx-border-width: 2.5;
+    -fx-effect: dropshadow(three-pass-box, -accent, 10, 0.75, 0, 0);
+}
+
+/* Password strength bar */
+.strength-track {
+    -fx-background-color: -input-bg;
+    -fx-background-radius: 4;
+    -fx-border-color: -card-border;
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+}
+
+.strength-weak {
+    -fx-background-color: -danger;
+    -fx-background-radius: 3;
+}
+
+.strength-okay {
+    -fx-background-color: -accent;
+    -fx-background-radius: 3;
+}
+
+.strength-strong {
+    -fx-background-color: -success;
+    -fx-background-radius: 3;
+}
+
+/* Dashboard top bar, badges, and feature cards */
+.top-bar {
+    -fx-background-color: -glass-bg;
+    -fx-border-color: -card-border;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 16 32 16 32;
+}
+
+.credits-badge {
+    -fx-background-color: -accent-soft;
+    -fx-border-color: -glass-edge;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 7 16 7 16;
+}
+
+.credits-badge-text {
+    -fx-text-fill: -accent;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.welcome-heading {
+    -fx-text-fill: -text;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+}
+
+.dash-card {
+    -fx-background-color: -card-bg;
+    -fx-background-radius: 12;
+    -fx-border-color: -card-border;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 12;
+    -fx-padding: 26 28 26 28;
+    -fx-alignment: TOP_LEFT;
+    -fx-content-display: GRAPHIC_ONLY;
+    -fx-effect: dropshadow(gaussian, -bg, 20, 0.45, 0, 6);
+}
+
+.dash-card:hover {
+    -fx-background-color: derive(-panel, 6%);
+    -fx-border-color: -accent;
+    -fx-border-width: 2;
+    -fx-translate-y: -5;
+    -fx-effect: dropshadow(gaussian, -accent, 18, 0.30, 0, 6);
+}
+
+.dash-card:pressed {
+    -fx-translate-y: -1;
+}
+
+.dash-card:focused {
+    -fx-border-color: -accent;
+    -fx-border-width: 2.5;
+    -fx-effect: dropshadow(three-pass-box, -accent, 14, 0.75, 0, 0);
+}
+
+.dash-card-title {
+    -fx-text-fill: -text;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.dash-card-desc {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 13px;
+}
+
+.dash-card-tag {
+    -fx-text-fill: -accent;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+/* Icons */
+.icon {
+    -fx-fill: -text-dim;
+}
+
+.primary-icon {
+    -fx-fill: -bg;
+}
+
+.accent-icon {
+    -fx-fill: -accent;
+}
+
+.danger-icon {
+    -fx-fill: -danger;
+}
+
+/* Race HUD styles (kept compatible with RaceHud, StartLights, HudDemo) */
+.hud-panel {
+    -fx-background-color: derive(-panel, -10%);
+    -fx-background-radius: 8;
+    -fx-border-color: derive(-panel, 22%);
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-padding: 12 16 12 16;
+    -fx-opacity: 0.92;
+}
+
+.hud-speed {
+    -fx-text-fill: -text;
+    -fx-font-size: 46px;
+    -fx-font-weight: bold;
+}
+
+.hud-unit {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.hud-caption {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.hud-value {
+    -fx-text-fill: -text;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.hud-rev-off {
+    -fx-fill: derive(-panel, 20%);
+}
+
+.hud-rev-low {
+    -fx-fill: -success;
+}
+
+.hud-rev-mid {
+    -fx-fill: -accent;
+}
+
+.hud-rev-high {
+    -fx-fill: -danger;
+}
+
+.hud-nitro-track {
+    -fx-background-color: -bg;
+    -fx-background-radius: 4;
+    -fx-border-color: derive(-panel, 25%);
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+}
+
+.hud-nitro-fill {
+    -fx-background-color: -accent;
+    -fx-background-radius: 3;
+}
+
+.hud-track-outline {
+    -fx-stroke: -text-dim;
+    -fx-stroke-width: 3;
+    -fx-fill: transparent;
+}
+
+.hud-player-dot {
+    -fx-fill: -accent;
+    -fx-stroke: -bg;
+    -fx-stroke-width: 1.5;
+}
+
+.start-light-off {
+    -fx-fill: derive(-panel, 18%);
+    -fx-stroke: derive(-panel, 30%);
+    -fx-stroke-width: 2;
+}
+
+.start-light-red {
+    -fx-fill: -danger;
+    -fx-stroke: -text;
+    -fx-stroke-width: 1.5;
+}
+
+.start-light-green {
+    -fx-fill: -success;
+    -fx-stroke: -text;
+    -fx-stroke-width: 1.5;
+}
