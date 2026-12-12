@@ -1,0 +1,244 @@
+/* Lane Zero stylesheet: JavaFX looked-up colour variables defined once at the top */
+.root {
+    -bg: #0E0F12;
+    -panel: #1A1C21;
+    -text: #F2F2F2;
+    -text-dim: #9AA0A6;
+    -accent: #FFC400;
+    -danger: #E5484D;
+    -success: #3DD68C;
+
+    -fx-background-color: -bg;
+    -fx-text-fill: -text;
+    -fx-font-family: "Barlow";
+    -fx-font-size: 14px;
+}
+
+.panel {
+    -fx-background-color: -panel;
+    -fx-background-radius: 8;
+    -fx-border-color: derive(-panel, 18%);
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-padding: 28;
+}
+
+.title-label {
+    -fx-text-fill: -text;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.subtitle-label {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 14px;
+}
+
+.field-label {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.dim-label {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 13px;
+}
+
+.accent-label {
+    -fx-text-fill: -accent;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.error-label {
+    -fx-text-fill: -danger;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.success-label {
+    -fx-text-fill: -success;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.text-field, .password-field {
+    -fx-background-color: -bg;
+    -fx-text-fill: -text;
+    -fx-prompt-text-fill: -text-dim;
+    -fx-border-color: derive(-panel, 25%);
+    -fx-border-width: 1.5;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 10 12 10 12;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: -accent;
+    -fx-border-width: 2;
+}
+
+.button {
+    -fx-background-color: derive(-panel, 12%);
+    -fx-text-fill: -text;
+    -fx-border-color: derive(-panel, 28%);
+    -fx-border-width: 1.5;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 10 18 10 18;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: derive(-panel, 22%);
+}
+
+.button:focused {
+    -fx-border-color: -accent;
+    -fx-border-width: 2.5;
+}
+
+.primary-button {
+    -fx-background-color: -accent;
+    -fx-text-fill: -bg;
+    -fx-border-color: -accent;
+}
+
+.primary-button:hover {
+    -fx-background-color: derive(-accent, 15%);
+}
+
+.primary-button:focused {
+    -fx-border-color: -text;
+    -fx-border-width: 2.5;
+    -fx-effect: dropshadow(three-pass-box, -accent, 10, 0.85, 0, 0);
+}
+
+.danger-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: -danger;
+    -fx-border-color: -danger;
+}
+
+.danger-button:hover {
+    -fx-background-color: derive(-danger, -65%);
+}
+
+.danger-button:focused {
+    -fx-border-color: -accent;
+    -fx-border-width: 2.5;
+}
+
+.icon {
+    -fx-fill: -text-dim;
+}
+
+.primary-icon {
+    -fx-fill: -bg;
+}
+
+.accent-icon {
+    -fx-fill: -accent;
+}
+
+.danger-icon {
+    -fx-fill: -danger;
+}
+
+/* Race HUD styles */
+.hud-panel {
+    -fx-background-color: derive(-panel, -10%);
+    -fx-background-radius: 8;
+    -fx-border-color: derive(-panel, 22%);
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-padding: 12 16 12 16;
+    -fx-opacity: 0.92;
+}
+
+.hud-speed {
+    -fx-text-fill: -text;
+    -fx-font-size: 46px;
+    -fx-font-weight: bold;
+}
+
+.hud-unit {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.hud-caption {
+    -fx-text-fill: -text-dim;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.hud-value {
+    -fx-text-fill: -text;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.hud-rev-off {
+    -fx-fill: derive(-panel, 20%);
+}
+
+.hud-rev-low {
+    -fx-fill: -success;
+}
+
+.hud-rev-mid {
+    -fx-fill: -accent;
+}
+
+.hud-rev-high {
+    -fx-fill: -danger;
+}
+
+.hud-nitro-track {
+    -fx-background-color: -bg;
+    -fx-background-radius: 4;
+    -fx-border-color: derive(-panel, 25%);
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+}
+
+.hud-nitro-fill {
+    -fx-background-color: -accent;
+    -fx-background-radius: 3;
+}
+
+.hud-track-outline {
+    -fx-stroke: -text-dim;
+    -fx-stroke-width: 3;
+    -fx-fill: transparent;
+}
+
+.hud-player-dot {
+    -fx-fill: -accent;
+    -fx-stroke: -bg;
+    -fx-stroke-width: 1.5;
+}
+
+.start-light-off {
+    -fx-fill: derive(-panel, 18%);
+    -fx-stroke: derive(-panel, 30%);
+    -fx-stroke-width: 2;
+}
+
+.start-light-red {
+    -fx-fill: -danger;
+    -fx-stroke: -text;
+    -fx-stroke-width: 1.5;
+}
+
+.start-light-green {
+    -fx-fill: -success;
+    -fx-stroke: -text;
+    -fx-stroke-width: 1.5;
+}
