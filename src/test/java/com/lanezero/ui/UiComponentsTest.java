@@ -52,4 +52,13 @@ class UiComponentsTest {
         assertTrue(next.timeSeconds() > 0.0);
         assertTrue(next.nitro() >= 0.0 && next.nitro() <= 1.0);
     }
+
+    @Test
+    void passwordStrengthEvaluatesWeakOkayAndStrong() {
+        assertEquals(PasswordFieldSupport.Strength.NONE, PasswordFieldSupport.evaluateStrength(""));
+        assertEquals(PasswordFieldSupport.Strength.WEAK, PasswordFieldSupport.evaluateStrength("abc12"));
+        assertEquals(PasswordFieldSupport.Strength.WEAK, PasswordFieldSupport.evaluateStrength("alllowercase"));
+        assertEquals(PasswordFieldSupport.Strength.OKAY, PasswordFieldSupport.evaluateStrength("Driver1"));
+        assertEquals(PasswordFieldSupport.Strength.STRONG, PasswordFieldSupport.evaluateStrength("LaneZero#21"));
+    }
 }

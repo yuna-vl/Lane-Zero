@@ -62,6 +62,7 @@ public class RegisterController {
         PasswordFieldSupport.bindTogglePair(passwordField, visiblePasswordField, passwordEyeIcon);
         PasswordFieldSupport.bindTogglePair(confirmPasswordField, visibleConfirmPasswordField, confirmPasswordEyeIcon);
 
+        strengthFill.setMaxWidth(Region.USE_PREF_SIZE);
         passwordField.textProperty().addListener((obs, oldVal, newVal) -> updateStrengthHint(newVal));
         updateStrengthHint("");
         clearError();
