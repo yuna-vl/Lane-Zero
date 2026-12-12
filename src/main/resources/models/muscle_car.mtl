@@ -1,0 +1,25 @@
+# Lane Zero materials
+newmtl body
+Kd 0.957 0.318 0.118
+newmtl cabin
+Kd 0.133 0.192 0.247
+newmtl hood_scoop
+Kd 0.129 0.129 0.129
+newmtl stripe_l
+Kd 1.000 1.000 1.000
+newmtl stripe_r
+Kd 1.000 1.000 1.000
+newmtl headlight_l
+Kd 1.000 0.949 0.702
+newmtl headlight_r
+Kd 1.000 0.949 0.702
+newmtl taillight
+Kd 0.835 0.000 0.000
+newmtl wheel_fl
+Kd 0.118 0.118 0.133
+newmtl wheel_fr
+Kd 0.118 0.118 0.133
+newmtl wheel_rl
+Kd 0.118 0.118 0.133
+newmtl wheel_rr
+Kd 0.118 0.118 0.133
