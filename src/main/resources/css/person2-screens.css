@@ -1,0 +1,116 @@
+/* =====================================================================================
+   PERSON 2 - presentation only. Styles ONLY the Main Menu, Garage and Settings screens
+   (every rule is scoped under .lz-main-menu / .lz-garage / .lz-settings), so it is NOT a global theme.
+   Member 4's lanezero.css stays the global stylesheet; when it covers these style classes this file
+   can simply be removed from the three FXML roots. No behaviour lives here - it is all in Java.
+   ===================================================================================== */
+
+.lz-main-menu, .lz-garage, .lz-settings {
+    -lz-bg: #0f1116;
+    -lz-panel: #1a1d26;
+    -lz-panel-border: #2c3140;
+    -lz-text: #f2f4f8;
+    -lz-muted: #9aa3b5;
+    -lz-accent: #ffd400;
+    -lz-accent-text: #14161c;
+    -lz-danger: #e5484d;
+    -lz-ok: #3ecf8e;
+
+    -fx-background-color: linear-gradient(to bottom, derive(-lz-bg, 6%), -lz-bg);
+    -fx-font-size: 14px;
+}
+
+.lz-main-menu .label, .lz-garage .label, .lz-settings .label,
+.lz-settings .check-box { -fx-text-fill: -lz-text; }
+
+.lz-main-menu .lz-title, .lz-garage .lz-title, .lz-settings .lz-title {
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -lz-accent;
+}
+.lz-main-menu .lz-subtitle, .lz-garage .lz-subtitle { -fx-text-fill: -lz-muted; -fx-font-size: 16px; }
+.lz-garage .lz-heading { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: -lz-text; }
+.lz-garage .lz-credits { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: -lz-accent; }
+.lz-garage .lz-label { -fx-text-fill: -lz-muted; }
+
+/* panels */
+.lz-garage .lz-panel, .lz-settings .lz-panel {
+    -fx-background-color: -lz-panel;
+    -fx-border-color: -lz-panel-border;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 16;
+}
+.lz-garage .lz-preview {
+    -fx-background-color: radial-gradient(center 50% 60%, radius 70%, #272c3a, -lz-panel);
+    -fx-background-radius: 8;
+    -fx-border-color: -lz-panel-border;
+    -fx-border-radius: 8;
+}
+
+/* buttons */
+.lz-main-menu .lz-button, .lz-garage .lz-button, .lz-settings .lz-button {
+    -fx-background-color: -lz-panel;
+    -fx-text-fill: -lz-text;
+    -fx-border-color: -lz-panel-border;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 9 18 9 18;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+.lz-main-menu .lz-button:hover, .lz-garage .lz-button:hover, .lz-settings .lz-button:hover {
+    -fx-background-color: derive(-lz-panel, 15%);
+}
+.lz-main-menu .lz-button:focused, .lz-garage .lz-button:focused, .lz-settings .lz-button:focused {
+    -fx-border-color: -lz-accent;
+    -fx-border-width: 2;
+}
+.lz-main-menu .lz-primary, .lz-garage .lz-primary, .lz-settings .lz-primary {
+    -fx-background-color: -lz-accent;
+    -fx-text-fill: -lz-accent-text;
+    -fx-border-color: -lz-accent;
+}
+.lz-main-menu .lz-primary:hover, .lz-garage .lz-primary:hover, .lz-settings .lz-primary:hover {
+    -fx-background-color: derive(-lz-accent, 20%);
+}
+.lz-main-menu .lz-danger { -fx-text-fill: -lz-danger; }
+.lz-garage .lz-button:disabled, .lz-settings .lz-button:disabled { -fx-opacity: 0.45; }
+
+/* lists */
+.lz-garage .lz-car-list {
+    -fx-background-color: -lz-panel;
+    -fx-border-color: -lz-panel-border;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+.lz-garage .lz-car-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: -lz-text;
+    -fx-padding: 14 12 14 12;
+}
+.lz-garage .lz-car-list .list-cell:filled:hover { -fx-background-color: derive(-lz-panel, 12%); }
+.lz-garage .lz-car-list .list-cell:filled:selected {
+    -fx-background-color: -lz-accent;
+    -fx-text-fill: -lz-accent-text;
+}
+
+/* stat + upgrade bars */
+.lz-garage .progress-bar .track { -fx-background-color: #2a2f3d; -fx-background-radius: 4; -fx-background-insets: 0; }
+.lz-garage .progress-bar .bar {
+    -fx-background-color: -lz-accent;
+    -fx-background-radius: 4;
+    -fx-background-insets: 0;
+    -fx-padding: 4;
+}
+
+/* messages */
+.lz-garage .lz-message, .lz-settings .lz-message { -fx-text-fill: -lz-muted; -fx-font-size: 14px; }
+.lz-garage .lz-error { -fx-text-fill: -lz-danger; }
+.lz-garage .lz-success { -fx-text-fill: -lz-ok; }
+
+/* settings controls */
+.lz-settings .slider .track { -fx-background-color: #2a2f3d; }
+.lz-settings .slider .thumb { -fx-background-color: -lz-accent; }
+.lz-settings .combo-box { -fx-background-color: -lz-panel; -fx-border-color: -lz-panel-border; }
+.lz-settings .combo-box .list-cell { -fx-text-fill: -lz-text; }
