@@ -43,8 +43,8 @@
                          styleClass="car-glass"/>
                 <SVGPath content="M 42 98 L 358 98 L 362 104 L 38 104 Z"
                          styleClass="car-trim"/>
-                <Circle cx="96" cy="106" r="22" styleClass="car-wheel"/>
-                <Circle cx="300" cy="106" r="22" styleClass="car-wheel"/>
+                <Circle centerX="96" centerY="106" radius="22" styleClass="car-wheel"/>
+                <Circle centerX="300" centerY="106" radius="22" styleClass="car-wheel"/>
             </Group>
         </VBox>
 
